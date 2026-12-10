@@ -1,31 +1,31 @@
 {
  "ok": true,
  "message": "",
- "started": "2026-12-10 10:01 KST",
- "finished": "2026-12-10 10:52 KST",
- "minutes": 50.5,
- "dart_calls": 22,
- "events": 7168,
- "pending_details": 518,
+ "started": "2026-12-10 13:25 KST",
+ "finished": "2026-12-10 14:15 KST",
+ "minutes": 50.1,
+ "dart_calls": 20,
+ "events": 7171,
+ "pending_details": 517,
  "history_complete": true,
  "months_pending": 0,
  "events_by_type": {
-  "acq_direct": 888,
-  "acq_trust": 1236,
+  "acq_direct": 889,
+  "acq_trust": 1237,
   "cancel": 1397,
   "disposal": 1733,
   "trust_cancel": 651,
-  "valueup": 1263
+  "valueup": 1264
  },
  "pending_by_type": {
   "acq_direct": 43,
   "acq_trust": 241,
   "cancel": 9,
   "disposal": 214,
-  "trust_cancel": 11
+  "trust_cancel": 10
  },
  "pending_errors": {
-  "no matching record (api returned 0: )": 191,
+  "no matching record (api returned 0: )": 190,
   "none": 9,
   "no matching record (api returned 2: 20260401003812,202608190": 7,
   "no matching record (api returned 1: 20251124000031)": 7,
