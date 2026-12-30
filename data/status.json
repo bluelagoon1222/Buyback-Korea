@@ -1,11 +1,11 @@
 {
  "ok": true,
  "message": "",
- "started": "2026-12-30 12:40 KST",
- "finished": "2026-12-30 13:46 KST",
+ "started": "2026-12-31 02:52 KST",
+ "finished": "2026-12-31 03:58 KST",
  "minutes": 65.4,
- "dart_calls": 78,
- "events": 7362,
+ "dart_calls": 83,
+ "events": 7364,
  "pending_details": 521,
  "history_complete": true,
  "months_pending": 0,
@@ -13,8 +13,8 @@
   "acq_direct": 906,
   "acq_trust": 1248,
   "cancel": 1471,
-  "disposal": 1776,
-  "trust_cancel": 671,
+  "disposal": 1777,
+  "trust_cancel": 672,
   "valueup": 1290
  },
  "pending_by_type": {
