@@ -1,9 +1,9 @@
 {
  "ok": true,
  "message": "",
- "started": "2027-01-02 03:24 KST",
- "finished": "2027-01-02 04:37 KST",
- "minutes": 73.2,
+ "started": "2027-01-02 05:57 KST",
+ "finished": "2027-01-02 06:48 KST",
+ "minutes": 51.1,
  "dart_calls": 11,
  "events": 7368,
  "pending_details": 521,
